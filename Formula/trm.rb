@@ -27,21 +27,6 @@ class Trm < Formula
     bin.install "trm"
   end
 
-  def caveats
-    <<~'EOS'
-       _
-      | |_ _ __ _ __ ___
-      | __| '__| '_ ` _ \
-      | |_| |  | | | | | |
-       \__|_|  |_| |_| |_|  cut shell noise. keep the signal.
-
-      Next steps:
-        trm install    # install always-on rules for your AI coding agents
-        trm doctor     # verify PATH, rules, config & telemetry
-        trm ui         # open live savings dashboard
-    EOS
-  end
-
   test do
     assert_match "trm #{version}", shell_output("#{bin}/trm --version")
   end
