@@ -11,4 +11,6 @@ cask "psst" do
   depends_on macos: :golden_gate
 
   app "Psst.app"
+
+  uninstall quit: "local.psst.launcher"
 end
