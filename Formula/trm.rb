@@ -2,23 +2,23 @@
 class Trm < Formula
   desc "Fast, zero-dependency Rust CLI that trims shell output for AI coding agents"
   homepage "https://github.com/misbeliever/shell-trim"
-  version "0.3.35"
+  version "0.3.36"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/misbeliever/shell-trim/releases/download/v#{version}/trm-macos-arm64.tar.gz"
-      sha256 "810c9142a1c223dd095cac1deb14b95fa47116f4ee1e29520c64e8f08c14a485"
+      sha256 "84672afdb576b321e134a8933deee9ba4a6bb45b2beaa78f7793258cb92c4bf9"
     end
     on_intel do
       url "https://github.com/misbeliever/shell-trim/releases/download/v#{version}/trm-macos-x86_64.tar.gz"
-      sha256 "cc8c39da61bc314ee8f615dceb32f7f83875ce5958d3331722b7556bc94b1d1c"
+      sha256 "737ab71f2f5089432a9e1ca68adde2f77f67b2e0626fe98faaef18f32d915f68"
     end
   end
 
   on_linux do
     url "https://github.com/misbeliever/shell-trim/releases/download/v#{version}/trm-linux-x86_64.tar.gz"
-    sha256 "2ddee1cc4b30af523988c390187f1fbc4aeb67cff71cf545729ce504531c3c5f"
+    sha256 "4523ad00f778145427ca0f7edb423c01636c9d49ae8a448dfdef7f9128ad61c0"
   end
 
   depends_on "ripgrep"
