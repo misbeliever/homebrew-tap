@@ -1,8 +1,8 @@
 class Psst < Formula
   desc "Keyboard launcher for apps and System Settings"
   homepage "https://github.com/misbeliever/Psst"
-  url "https://github.com/misbeliever/Psst/archive/refs/tags/v0.1.7.tar.gz"
-  sha256 "b8cadcf04982068d48e7429371ee03adbcedde744e8fef48b2e27b20490e1e47"
+  url "https://github.com/misbeliever/Psst/archive/refs/tags/v0.1.8.tar.gz"
+  sha256 "f0dd247378e043b20e818ec045876b6b798613dbf7e6b12a3544dab76bd5b52b"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
