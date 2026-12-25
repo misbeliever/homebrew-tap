@@ -1,6 +1,6 @@
 cask "psst" do
-  version "0.1.6"
-  sha256 "b3c3266801776d6c36ca5dad4ef6e82131343e97e6016981bdd66fd4c140d591"
+  version "0.1.7"
+  sha256 "da6645c6ed6fb5b43ac1289441f4520e5f6e7c95192146b41a4349ddae80be67"
 
   url "https://github.com/misbeliever/Psst/releases/download/v#{version}/Psst-arm64.zip"
   name "Psst"
